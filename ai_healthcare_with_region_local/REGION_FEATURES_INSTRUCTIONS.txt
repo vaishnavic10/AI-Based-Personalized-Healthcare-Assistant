@@ -1,0 +1,1 @@
+Region-based recommendation and auto-detect features added. Run backend (Flask) and frontend (React) as before.
